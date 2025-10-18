@@ -1,0 +1,21 @@
+{
+  "type": "record",
+  "name": "TransactionV1",
+  "namespace": "fraud.contracts",
+  "fields": [
+    {"name": "transaction_id", "type": "string"},
+    {"name": "user_id", "type": "string"},
+    {"name": "merchant_id", "type": "string"},
+    {"name": "amount", "type": "double"},
+    {"name": "currency", "type": "string"},
+    {"name": "timestamp_ms", "type": "long"},
+    {"name": "channel", "type": {"type":"enum","name":"Channel","symbols":["POS","WEB","APP"]}},
+    {"name": "device_id", "type": ["null","string"], "default": null},
+    {"name": "ip", "type": ["null","string"], "default": null},
+    {"name": "lat", "type": ["null","float"], "default": null},
+    {"name": "lon", "type": ["null","float"], "default": null},
+    {"name": "mcc", "type": "string"},
+    {"name": "is_authorized", "type": "boolean"},
+    {"name": "label_is_fraud", "type": ["null","boolean"], "default": null}
+  ]
+}
